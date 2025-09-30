@@ -4,6 +4,7 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 
+import java.time.Duration;
 import java.util.List;
 
 public class MyFirstSeleniumProgram3 {
@@ -13,7 +14,7 @@ public class MyFirstSeleniumProgram3 {
         ChromeDriver driver = new ChromeDriver();
         driver.get("https://datatables.net/examples/data_sources/ajax.html");
 
-        Thread.sleep(3000);
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 
         List<WebElement> allLinks =driver.findElements(By.tagName("a"));
 
