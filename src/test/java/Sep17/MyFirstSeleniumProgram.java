@@ -32,28 +32,13 @@ public class MyFirstSeleniumProgram {
         //get all input fields
 
         //20
-           for(WebElement link:allLinks){
+        System.out.println("All links "+allLinks.size();
+        for(WebElement link:allLinks){
 
             if(!(link.getText().isEmpty()) && link.getText().length()<10)
                 System.out.println(link.getText());
 
         }
-
-           for(WebElement link:allLinks){
-
-            if(!(link.getText().isEmpty()) && link.getText().length()<10)
-                System.out.println(link.getText());
-
-        }
-
-           for(WebElement link:allLinks){
-
-            if(!(link.getText().isEmpty()) && link.getText().length()<10)
-                System.out.println(link.getText());
-
-        }
-
-
 
 
 
